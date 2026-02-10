@@ -1,0 +1,91 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.heading {
+  margin: 0 0 0.25rem;
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  background: #16213e;
+  border: 1px solid #1f3050;
+  transition: opacity 0.3s;
+}
+
+.card.dead {
+  opacity: 0.5;
+}
+
+.you {
+  border-color: #f0c040;
+}
+
+.name {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.youBadge {
+  font-size: 0.65rem;
+  background: #f0c040;
+  color: #1a1a2e;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+.badges {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.role {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.cat {
+  background: #2a5a3a;
+  color: #8f8;
+}
+
+.coyote {
+  background: #5a2a2a;
+  color: #faa;
+}
+
+.status {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+}
+
+.status_alive {
+  background: #1a3a2a;
+  color: #6c6;
+}
+
+.status_imprisoned {
+  background: #3a3a1a;
+  color: #cc6;
+}
+
+.status_dead {
+  background: #3a1a1a;
+  color: #c66;
+}

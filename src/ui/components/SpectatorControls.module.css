@@ -1,0 +1,38 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0;
+}
+
+.pauseButton {
+  padding: 0.4rem 1rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #2a2a3e;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.pauseButton:hover {
+  background: #3a3a4e;
+}
+
+.speedLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.slider {
+  width: 100px;
+  accent-color: #f0c040;
+}
+
+.speedValue {
+  min-width: 2.5rem;
+  color: #aaa;
+}

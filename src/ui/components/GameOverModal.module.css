@@ -1,0 +1,93 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #1a1a2e;
+  border: 2px solid #333;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 420px;
+  width: 90%;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.catWin {
+  color: #6c6;
+}
+
+.coyoteWin {
+  color: #e66;
+}
+
+.reason {
+  color: #aaa;
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.roles {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.rolesHeading {
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+}
+
+.roleRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #222;
+}
+
+.playerName {
+  color: #ccc;
+}
+
+.role {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+}
+
+.catRole {
+  background: #2a5a3a;
+  color: #8f8;
+}
+
+.coyoteRole {
+  background: #5a2a2a;
+  color: #faa;
+}
+
+.playAgain {
+  padding: 0.6rem 2rem;
+  border: none;
+  border-radius: 8px;
+  background: #f0c040;
+  color: #1a1a2e;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.playAgain:hover {
+  background: #ffd060;
+}

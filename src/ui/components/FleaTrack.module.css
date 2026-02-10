@@ -1,0 +1,62 @@
+.track {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+}
+
+.label {
+  font-weight: 600;
+  color: #c0a060;
+  min-width: 3rem;
+}
+
+.disabled {
+  font-size: 0.85rem;
+  color: #555;
+  font-style: italic;
+}
+
+.dots {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.dot {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #2a2a1a;
+  color: #555;
+  border: 2px solid #3a3a2a;
+  transition: all 0.3s;
+}
+
+.active {
+  background: #6a5a2a;
+  color: #fff;
+  border-color: #9a8a4a;
+}
+
+.safe {
+  background: #2a6a3a;
+  color: #8f8;
+  border-color: #4a9a5a;
+}
+
+.danger {
+  background: #8a2a2a;
+  color: #faa;
+  border-color: #ba4a4a;
+}
+
+.status {
+  font-size: 0.8rem;
+  color: #888;
+  font-style: italic;
+}

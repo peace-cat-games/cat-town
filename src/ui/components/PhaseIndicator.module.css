@@ -1,0 +1,28 @@
+.indicator {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.night {
+  background: #0f3460;
+  border: 1px solid #1a5276;
+}
+
+.day {
+  background: #2c3e50;
+  border: 1px solid #3d566e;
+}
+
+.round {
+  font-size: 1.1rem;
+  color: #f0c040;
+}
+
+.phase {
+  font-size: 0.95rem;
+  color: #ddd;
+}
